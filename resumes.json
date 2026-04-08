@@ -1,0 +1,19 @@
+[
+{
+"name": "Shaanth",
+"skills": ["Python","Machine Learning","SQL","Data Structures"],
+"projects": [
+"ML prediction system using Python",
+"SQL data analysis project"
+]
+},
+
+{
+"name": "Arun",
+"skills": ["Computer Networks","Linux","Cybersecurity"],
+"projects": [
+"Network packet analyzer",
+"Firewall implementation"
+]
+}
+]

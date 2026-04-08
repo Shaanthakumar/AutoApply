@@ -1,0 +1,31 @@
+[
+{
+"id":1,
+"title":"Python Developer",
+"required_skills":["Python","SQL"]
+},
+
+{
+"id":2,
+"title":"Machine Learning Engineer",
+"required_skills":["Python","Machine Learning"]
+},
+
+{
+"id":3,
+"title":"Network Engineer",
+"required_skills":["Computer Networks"]
+},
+
+{
+"id":4,
+"title":"Cybersecurity Analyst",
+"required_skills":["Cybersecurity","Linux"]
+},
+
+{
+"id":5,
+"title":"Data Analyst",
+"required_skills":["SQL","Python"]
+}
+]
